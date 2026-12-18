@@ -1,11 +1,10 @@
-﻿# Audio_Generation_Gen_Ai
-
+# Audio_Generation_Gen_Ai
 
 # AI Podcast Generator using n8n, Google Gemini & Murf AI
 
 An AI-powered podcast generation application that transforms user-provided topics into audio podcasts using Generative AI, workflow automation, and Text-to-Speech technology.
 
-The project combines **n8n, Google Gemini, Murf AI, and Lovable** to automate the complete process, from receiving user input to generating playable audio.
+The project combines **n8n, Google Gemini, Murf AI, and Custom Frontend Development** to automate the complete process, from receiving user input to generating playable audio.
 
 ## Live Application
 
@@ -29,7 +28,8 @@ The generated script is then passed to Murf AI through an HTTP Request API integ
 | Murf AI | Text-to-Speech generation |
 | HTTP Request Node | API integration and audio retrieval |
 | Webhook Node | Receiving frontend user input |
-| Lovable | Frontend application development |
+| Frontend Development | Application interface and user interaction |
+| Vercel | Application deployment |
 
 ## How It Works
 
@@ -101,7 +101,8 @@ While building this project, I gained practical experience in:
 - Working with REST APIs and HTTP Request nodes.
 - Understanding Text-to-Speech (TTS) technology.
 - Connecting frontend applications with backend automation.
-- Using vibe coding tools such as Lovable to build application interfaces.
+- Developing and deploying a web application.
+- Integrating third-party AI services into real-world applications.
 
 ## Future Improvements
 
@@ -114,8 +115,8 @@ While building this project, I gained practical experience in:
 
 ## Acknowledgements
 
-Special thanks to the teams behind n8n, Google Gemini, Murf AI, and Lovable for providing the tools and technologies that made this project possible.
+Special thanks to the teams behind n8n, Google Gemini, and Murf AI for providing the tools and technologies that made this project possible.
 
 ---
 
-**Built as part of my hands-on learning journey in Generative AI, AI Audio Generation, and Workflow Automation.**
+**Built as part of my hands-on learning journey in Generative AI, AI Audio Generation, API Integration, and Workflow Automation.**
